@@ -1,3 +1,5 @@
 fastapi[standard]
 pydantic
 psycopg
+bcrypt
+python-jose[cryptography]
